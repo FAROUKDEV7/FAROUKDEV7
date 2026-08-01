@@ -95,8 +95,5 @@
 
 </div>
 
----
 
-<div align="center">
-<sub>Built with precision · Driven by clean code</sub>
-</div>
+
